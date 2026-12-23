@@ -29,7 +29,7 @@ $$\text{Env}[i] = \max_{0 \le j \le L} (\text{Gate}[i + j]) * h_{\text{FIR}}$$
 ## Installation
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/numpy-audio-mastering-dsp.git](https://github.com/YOUR_USERNAME/numpy-audio-mastering-dsp.git)
+git clone [https://github.com/Majdalkhatib-eng/numpy-audio-mastering-dsp.git](https://github.com/Majdalkhatib-eng/numpy-audio-mastering-dsp.git)
 cd numpy-audio-mastering-dsp
 pip install -r requirements.txt
 ```
